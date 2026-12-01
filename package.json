@@ -1,0 +1,13 @@
+{
+  "name": "cascade",
+  "version": "1.0.0",
+  "description": "A generative rhythm studio built on the Web Audio API with zero dependencies",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "serve": "python3 -m http.server 8080"
+  },
+  "keywords": ["web-audio", "euclidean-rhythm", "generative-music", "synthesis"],
+  "license": "MIT",
+  "author": "Omer Almasharraf"
+}

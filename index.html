@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>cascade · generative rhythm studio</title>
+<link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="dot"></span>
+      <h1>cascade</h1>
+      <p>a generative rhythm studio that runs on nothing but Web Audio</p>
+    </div>
+    <div class="transport">
+      <button id="play" class="primary" type="button">Play</button>
+      <button id="reroll" type="button">New piece</button>
+      <button id="remix" type="button">Remix melody</button>
+      <button id="export" type="button">Export WAV</button>
+    </div>
+  </header>
+
+  <section class="panel">
+    <div class="controls">
+      <label>Tempo <output id="bpmOut">92</output>
+        <input id="bpm" type="range" min="54" max="168" value="92" />
+      </label>
+      <label>Root <select id="root"></select></label>
+      <label>Scale <select id="scale"></select></label>
+      <label>Steps <select id="steps">
+        <option>8</option><option selected>16</option><option>32</option>
+      </select></label>
+      <label>Seed <input id="seed" type="number" min="1" max="999999" value="7" /></label>
+      <p id="summary" class="summary"></p>
+    </div>
+    <canvas id="scope" aria-hidden="true"></canvas>
+  </section>
+
+  <section id="grid" class="grid" aria-label="step grid"></section>
+
+  <footer>
+    <p>Every hit is a Euclidean rhythm. Pitches are pulled from the current scale's triads and voiced to move as little as possible, so random patterns still sound like music. Click any cell to edit it.</p>
+  </footer>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
